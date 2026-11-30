@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="green">#07C160</color>
+    <color name="green_dark">#059A4C</color>
+    <color name="bg">#F4F6F8</color>
+    <color name="ink">#151A1F</color>
+    <color name="muted">#8A9099</color>
+    <color name="line">#ECEFF3</color>
+    <color name="white">#FFFFFF</color>
+    <color name="code_bg">#F7F9FA</color>
+    <color name="pill_pending">#E6F8EE</color>
+    <color name="pill_urgent">#FFF4E3</color>
+    <color name="pill_gray">#F1F3F5</color>
+    <color name="transparent">#00000000</color>
+</resources>
