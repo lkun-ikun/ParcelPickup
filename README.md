@@ -113,16 +113,9 @@ adb install -r ParcelPickup-release.apk
 
 这不是“加壳”式的 DEX 加密。真加固（360加固、腾讯乐固、梆梆等）需要把 APK 上传到第三方平台，通常要账号/付费，而且壳和短信广播、权限申请可能有兼容问题，个人自用不建议。
 
-**签名文件（务必备份）**
+**签名说明**
 
-- Keystore：`keystore/parcel-release.jks`
-- 密码配置：`keystore.properties`
-- 证书 SHA-256：`24D8C7FEC204316117333A01345A5870D779C53FE66CB30E354EABD66BFD8754`
-- APK SHA-256：`8C601EF638198B45343EEE1D21B980371D885271C966660B197616ED52B931A0`
-
-> GitHub 仓库里**没有**上传 `keystore/` 和 `keystore.properties`（签名私钥不能公开），它们只在本机保留。
-
-丢了 keystore 或密码，就无法给已安装的版本做覆盖升级，只能卸载重装。建议把 `keystore/` 和 `keystore.properties` 一起备份到网盘/密码管理器。
+发布包使用本地 keystore 签名。签名文件和密码只保留在本机，**不会上传到仓库**，请自行备份；丢失后无法给已安装的版本做覆盖升级。
 
 ## 自己构建
 
@@ -154,8 +147,6 @@ parcel-app/
 │  │  └─ NotificationHelper.java 通知渠道
 │  ├─ res/                      布局、颜色、图标
 │  └─ AndroidManifest.xml
-├─ keystore/parcel-release.jks  发布签名
-├─ keystore.properties          签名密码
 ├─ ParcelPickup-release.apk     正式包
 └─ ParcelPickup-debug.apk       调试包
 ```
