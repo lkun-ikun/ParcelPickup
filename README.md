@@ -2,6 +2,7 @@
 
 一个只给自己用的安卓 App：收到取件短信后**自动解析、自动入库、通知栏提醒**，打开 App 就能看到所有待取件，不需要粘贴、截图或装转发工具。
 
+- **下载页**：[GitHub Releases](https://github.com/lkun-ikun/ParcelPickup/releases/latest)
 - **正式包**：[ParcelPickup-release.apk](ParcelPickup-release.apk)（45.4 KB，已混淆 + 已签名，v1.2）
 - 调试包：[ParcelPickup-debug.apk](ParcelPickup-debug.apk)（仅开发用）
 - 包名：`com.parcel.pickup`
